@@ -1,0 +1,17 @@
+name: pallas
+description: A command-line tool to automatically generate UML class diagrams from Dart and Flutter project structures.
+version: 1.0.1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  analyzer: ^6.4.1
+  args: ^2.5.0
+  path: ^1.9.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
+
+executables:
+  pallas:
